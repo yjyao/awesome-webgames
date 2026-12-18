@@ -38,5 +38,6 @@
 -   [方块制作人](https://david-peter.de/cube-composer/)
 -   [你画我猜](https://gartic.io)
 -   [传话游戏](https://garticphone.com)
+-   [小小余料工坊](https://3dblockpuzzle.com/)
 
 <sub>名字都是瞎译的</sub>
