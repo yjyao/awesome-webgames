@@ -41,4 +41,6 @@
 -   [小小余料工坊](https://3dblockpuzzle.com/)
 -   [工具邦小游戏合集](https://tw.piliapp.com/game) - 逾 40 款小游戏。包括经典棋牌类和本地双人小游戏
 
+-   [每日咖啡因猜高低（Daily Caffeine Quiz）](https://www.prefecturestea.com/daily-caffeine-quiz)
+
 <sub>名字都是瞎译的</sub>
